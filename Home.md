@@ -17,13 +17,13 @@ When the user is logged in, a page shows up, displaying the current status of th
 
 This feature requires a Fridge inventory, including Additions and Removals from the Fridge. Above the lists, a use should have a simple way to choose to add or remove items from the fridge. Possible ways to change the state of the Fridge:
 
-* Additions to the Fridge *
+** Additions to the Fridge **
 
 1. scan bar-codes when shopping / putting things into the Fridge
 2. auto-parse from bill 
 3. manual add
 
-* Removals from the Fridge *
+** Removals from the Fridge **
 
 1. manual
 2. auto - expired
