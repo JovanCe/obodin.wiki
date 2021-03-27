@@ -33,6 +33,8 @@ c) Display page (Fridge status)
 
 a) Datastore - Cloud database
 b) Business logic - Cloud compute
+i) Backend language: Kotlin - choose framework
+ii) Frontend language: JS - choose framework
 
 
 
