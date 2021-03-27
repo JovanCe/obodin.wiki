@@ -31,15 +31,13 @@ This feature requires a Fridge inventory, including Additions and Removals from 
 
 # Tech solution
 
-- Requires a datastore and business logic to calculate display page 
-
-
-
-
-a) Datastore - Cloud database
-b) Business logic - Cloud compute
-- Backend language: Kotlin - choose framework
-- Frontend language: JS - choose framework
+- Requires a datastore and business logic to calculate the display page 
+1. Datastore - Cloud database
+2. Business logic - Cloud compute
+- Backend language: 
+1. Kotlin - choose framework
+- Frontend language: 
+1. JS - choose framework
 
 
 
