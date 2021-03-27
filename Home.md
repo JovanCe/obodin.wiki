@@ -13,23 +13,21 @@ Requires a Login page. All user stories will be separate pages / modules once th
 
 ## 1. As a user, I'd like to get daily notifications for when my food is about to expire, up to 1 week into the future.
 
-This requires a Fridge inventory, including Additions and Removals from the Fridge. Possible ways to get to it:
+When the user is logged in, a page shows up, displaying the current status of the Fridge items - a list of items that are about to expire, and a list of others available (below). Other user stories show up as separate views / panels in the app.
 
-### Additions to the Fridge
+This feature requires a Fridge inventory, including Additions and Removals from the Fridge. Above the lists, a use should have a simple way to choose to add or remove items from the fridge. Possible ways to change the state of the Fridge:
+
+* Additions to the Fridge *
 
 1. scan bar-codes when shopping / putting things into the Fridge
 2. auto-parse from bill 
 3. manual add
 
-### Removals from the Fridge
+* Removals from the Fridge *
 
 1. manual
 2. auto - expired
 3. auto - deduct using recipe
-
-
-c) Display page (Fridge status)
-
 
 # Tech solution
 
