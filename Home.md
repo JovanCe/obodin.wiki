@@ -7,29 +7,36 @@ Welcome to the obodin wiki!
 3. As a user, I'd like to set a list of dishes/meals to eat that week, and the app gives a recommendation of which groceries are needed and which are already in the fridge.
 
 # Features
-0. Requires a landing page in the app 
+## 0. Landing page in the app 
 
-a) Login page
+Requires a Login page. All user stories will be separate pages / modules once the user has logged in.
 
-1. As a user, I'd like to get daily notifications for when my food is about to expire, up to 1 week into the future.
-- Requires a Fridge inventory. Possible ways to get to it:
+## 1. As a user, I'd like to get daily notifications for when my food is about to expire, up to 1 week into the future.
 
-a) Additions to the Fridge
+This requires a Fridge inventory, including Additions and Removals from the Fridge. Possible ways to get to it:
 
-i) scan bar-codes when shopping / putting things into the Fridge
-ii) auto-parse from bill 
-iii) manual add
+### Additions to the Fridge
 
-b) Removals from the Fridge
+1. scan bar-codes when shopping / putting things into the Fridge
+2. auto-parse from bill 
+3. manual add
 
-i) manual
-ii) auto - expired
-iii) auto - deduct using recipe
+### Removals from the Fridge
+
+1. manual
+2. auto - expired
+3. auto - deduct using recipe
 
 
 c) Display page (Fridge status)
 
+
+# Tech solution
+
 - Requires a datastore and business logic to calculate display page 
+
+
+
 
 a) Datastore - Cloud database
 b) Business logic - Cloud compute
